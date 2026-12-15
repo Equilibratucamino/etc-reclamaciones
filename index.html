@@ -740,7 +740,10 @@ footer .links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem}
 
   // WhatsApp links
   var waText='Hola, quiero que estudiéis mi caso de reclamación por depósitos en un casino sin licencia.';
-  [].forEach.call(document.querySelectorAll('.js-wa'),function(a){a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(waText)});
+  [].forEach.call(document.querySelectorAll('.js-wa'),function(a){
+    a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(waText);
+    a.addEventListener('click',function(){if(typeof fbq==='function') fbq('track','Contact');});
+  });
 
   // open the dropdown form from any CTA
   var quiz=document.getElementById('solicitud');
@@ -836,6 +839,7 @@ footer .links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem}
         ?'Se ha abierto WhatsApp con tu mensaje ya escrito. Solo tienes que pulsar «Enviar» en WhatsApp y te respondemos lo antes posible.'
         :'Se ha abierto tu correo con el mensaje ya escrito. Solo tienes que pulsar «Enviar». Si no se abre, cópialo y mándalo a '+MAIL+'.';
       setTimeout(function(){form.hidden=true;done.hidden=false;},300);
+      if(typeof fbq==='function') fbq('track','Lead');
       var url=buildUrl(a.dataset.via,d);
       setTimeout(function(){window.open(url,'_blank');},50);
     });

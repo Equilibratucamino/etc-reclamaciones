@@ -143,6 +143,7 @@ def page(a):
 <h2>Preguntas frecuentes</h2>
 <div class="faq">{faq}</div>
 <aside class="more"><strong>Sigue leyendo</strong><ul>{others}</ul></aside>
+<aside class="more"><strong>Han hablado de nosotros</strong><ul><li><a href="https://www.publico.es/sociedad/algoritmo-adiccion-plan-bustinduy-frenar-enganche-juego-online.html" target="_blank" rel="noopener">Diario Público: el plan de Bustinduy para frenar el enganche al juego online</a></li><li><a href="https://www.publico.es/sociedad/ataque-nuclear-israel-nueva-pandemia-apuestas-insolitas-nuevo-casino-global.html" target="_blank" rel="noopener">Diario Público: apuestas insólitas y el nuevo casino global</a></li></ul></aside>
 <p class="disc">Contenido informativo, no constituye asesoramiento legal ni garantiza resultados. Cada caso se estudia de forma individual.</p>
 </main>
 <footer><div class="w"><a href="/">Recuperar dinero de casinos sin licencia</a> · Un servicio de <a href="https://app.equilibratucamino.com">ETC — Equilibra tu camino</a> · <a href="https://equilibratucamino.com">equilibratucamino.com</a></div></footer>

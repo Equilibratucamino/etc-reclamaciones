@@ -105,8 +105,8 @@ def page(a):
     others=''.join(f'<li><a href="/articulos/{o["slug"]}/">{esc(o["title"])}</a></li>' for o in A if o['slug']!=a['slug'])
     ld=json.dumps({"@context":"https://schema.org","@graph":[
       {"@type":"Article","headline":a['h1'],"description":a['desc'],"datePublished":DATE,"dateModified":DATE,"inLanguage":"es-ES","mainEntityOfPage":url,
-       "author":{"@type":"Organization","name":"Equipo ETC","url":"https://equilibratucamino.com"},
-       "publisher":{"@type":"Organization","name":"ETC — Equilibra tu camino","url":"https://equilibratucamino.com"}},
+       "author":{"@type":"Organization","name":"Equipo ETC","url":"https://app.equilibratucamino.com"},
+       "publisher":{"@type":"Organization","name":"ETC — Equilibra tu camino","url":"https://app.equilibratucamino.com"}},
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":r}} for q,r in a['faq']]},
       {"@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Inicio","item":BASE+"/"},
@@ -145,7 +145,7 @@ def page(a):
 <aside class="more"><strong>Sigue leyendo</strong><ul>{others}</ul></aside>
 <p class="disc">Contenido informativo, no constituye asesoramiento legal ni garantiza resultados. Cada caso se estudia de forma individual.</p>
 </main>
-<footer><div class="w"><a href="/">Recuperar dinero de casinos sin licencia</a> · Un servicio de <a href="https://equilibratucamino.com" rel="noopener">ETC — Equilibra tu camino</a></div></footer>
+<footer><div class="w"><a href="/">Recuperar dinero de casinos sin licencia</a> · Un servicio de <a href="https://app.equilibratucamino.com">ETC — Equilibra tu camino</a> · <a href="https://equilibratucamino.com">equilibratucamino.com</a></div></footer>
 </body></html>'''
 
 for a in A:

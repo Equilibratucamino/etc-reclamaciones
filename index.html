@@ -25,12 +25,13 @@ src="https://www.facebook.com/tr?id=4078225929165773&ev=PageView&noscript=1"
   gtag('config', 'G-T1LRM4ZX97');
 </script>
 <meta charset="utf-8">
-<link rel="icon" type="image/png" href="/favicon.png">
-<link rel="shortcut icon" type="image/png" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Reclamar Dinero Casino Sin Licencia | Devolución de Depósitos con Tarjeta | ETC.</title>
 <link rel="canonical" href="https://recupera.equilibratucamino.com/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiMzMkI0OEMiLz48dGV4dCB4PSI1MCUiIHk9IjU1JSIgZG9taW5hbnQtYmFzZWxpbmU9Im1pZGRsZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iODAwIiBmb250LXNpemU9IjE0IiBmaWxsPSJ3aGl0ZSI+RTwvdGV4dD48L3N2Zz4=">
 <meta name="description" content="¿Perdiste dinero en un casino online sin licencia? Reclamamos la devolución de tus depósitos con tarjeta Visa o Mastercard. Estudio gratuito, sin pagos por adelantado. Solo pagas si recuperas tu dinero.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="keywords" content="reclamar dinero casino online, reclamar dinero casino sin licencia, devolución dinero casino, casino sin licencia españa, recuperar dinero casino online, reclamación casino tarjeta, chargeback casino">
@@ -219,6 +220,14 @@ p{margin:0}
 .opts.two{grid-template-columns:1fr 1fr}
 .opts.three{grid-template-columns:repeat(3,1fr)}
 @media (max-width:480px){.opts.three{grid-template-columns:1fr}}
+.opts.amounts{grid-template-columns:1fr 1fr}
+.opts.amounts .opt-no{grid-column:1/-1;justify-self:center;margin-top:.7rem;margin-bottom:.35rem;pointer-events:none;user-select:none}
+.opts.amounts .opt:not(.opt-no) span{white-space:nowrap;font-size:.95rem}
+.opts.amounts .opt:not(.opt-no) span small{white-space:nowrap;font-size:.7rem}
+.opt-no input{cursor:not-allowed}
+.opt.opt-no span{background:#fde4e4;border-color:#f3b5b5;color:#b3261e;cursor:default;opacity:1;min-height:0;padding:.45rem 1rem;border-radius:12px;font-size:.85rem;font-weight:600}
+.opt.opt-no span small{display:none}
+.opt.opt-no input:hover+span{border-color:#f3b5b5}
 .opt{position:relative}
 .opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
 .opt span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.1rem;text-align:center;min-height:3.3rem;padding:.6rem .7rem;border-radius:14px;border:1.5px solid var(--line);background:var(--soft-2);font-weight:600;font-size:.95rem;transition:border-color .15s,background .15s}
@@ -447,10 +456,12 @@ footer .links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem}
 
           <fieldset class="q">
             <legend><span class="qn">2</span><span>¿Qué cantidad aproximada?</span></legend>
-            <div class="opts three">
-              <label class="opt"><input type="radio" name="q2" value="Menos de 1.000 €" id="q2-a" required=""><span>−1.000 €<small>menos de 1.000</small></span></label>
-              <label class="opt"><input type="radio" name="q2" value="Entre 1.000 y 10.000 €" id="q2-b"><span>1.000–10.000 €<small>entre 1.000 y 10.000</small></span></label>
-              <label class="opt"><input type="radio" name="q2" value="Más de 10.000 €" id="q2-c"><span>+10.000 €<small>más de 10.000</small></span></label>
+            <div class="opts amounts">
+              <label class="opt opt-no"><input type="radio" name="q2" value="Menos de 1.500 €" id="q2-x" disabled><span>No reclamamos menos de 1.500 €<small>cantidad mínima no alcanzada</small></span></label>
+              <label class="opt"><input type="radio" name="q2" value="Entre 1.500 y 5.000 €" id="q2-a" required=""><span>1.500–5.000 €<small>entre 1.500 y 5.000</small></span></label>
+              <label class="opt"><input type="radio" name="q2" value="Entre 5.000 y 10.000 €" id="q2-b"><span>5.000–10.000 €<small>entre 5.000 y 10.000</small></span></label>
+              <label class="opt"><input type="radio" name="q2" value="Entre 10.000 y 30.000 €" id="q2-c"><span>10.000–30.000 €<small>entre 10.000 y 30.000</small></span></label>
+              <label class="opt"><input type="radio" name="q2" value="Más de 30.000 €" id="q2-d"><span>+30.000 €<small>más de 30.000</small></span></label>
             </div>
           </fieldset>
 

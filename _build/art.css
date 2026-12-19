@@ -1,0 +1,18 @@
+:root{--bg:#FAFAF8;--ink:#1A1A1A;--muted:#6B6F6C;--line:#E8E8E4;--green:#32B48C;--deep:#228A6A;--soft:#EEF9F5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:44rem;margin:0 auto;padding:0 max(1rem,env(safe-area-inset-left))}
+.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.top .w{display:flex;justify-content:space-between;align-items:center;height:3.6rem}
+.logo{font-weight:800;font-size:1.4rem;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.wa{background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:.45rem 1rem;border-radius:99px;font-size:.9rem}
+.art{padding-block:1.5rem 3rem}.bc{font-size:.85rem;color:var(--muted)}.bc a{color:var(--muted)}
+h1{font-family:Fraunces,Georgia,serif;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.18;margin:.6rem 0;text-wrap:balance}
+h2{font-family:Fraunces,Georgia,serif;font-size:1.45rem;line-height:1.25;margin:2.2rem 0 .4rem}
+.meta{color:var(--muted);font-size:.88rem;margin:0}.lead{font-size:1.15rem;margin:1rem 0}
+.toc{background:var(--soft);border-radius:14px;padding:1rem 1.3rem;margin:1.2rem 0;font-size:.95rem}.toc ol{margin:.4rem 0 0;padding-left:1.2rem}.toc a{color:var(--deep)}
+p,li{max-width:65ch}ul,ol{padding-left:1.3rem}li{margin:.3rem 0}
+.cta{background:var(--soft);border:1.5px solid #BFE6D5;border-radius:18px;padding:1.4rem;margin:2.4rem 0;text-align:center}.cta h2{margin-top:0}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.6rem;border-radius:99px}
+.faq details{border:1px solid var(--line);background:#fff;border-radius:12px;padding:.8rem 1rem;margin:.5rem 0}.faq summary{cursor:pointer;font-weight:600}
+.more{margin-top:2rem;font-size:.95rem}.more a{color:var(--deep)}
+.disc{font-size:.8rem;color:var(--muted);margin-top:2rem;border-top:1px solid var(--line);padding-top:1rem}
+footer{background:#222;color:#F3F6F4;padding:1.6rem 0;font-size:.85rem;text-align:center}footer a{color:#F3F6F4}

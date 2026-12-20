@@ -166,6 +166,25 @@ A=[
 ('¿Qué documentos necesito?','Los extractos de la tarjeta con los cargos al casino y las fechas e importes de los depósitos.'),
 ('¿Cuánto cuesta?','El estudio es gratuito y solo pagas si se recupera tu dinero.')],
 },
+{
+'slug':'polymarket-kalshi-espana-bloqueo-consumo-que-significa',
+'title':'Polymarket y Kalshi en España: bloqueo de Consumo y qué significa para ti',
+'h1':'Polymarket y Kalshi en España: bloqueo de Consumo y qué significa para ti',
+'desc':'El Ministerio de Consumo ordenó el bloqueo cautelar de Polymarket y Kalshi por operar sin habilitación. Qué son, qué riesgos tienen y qué puedes hacer si perdiste dinero.',
+'lead':'Polymarket y Kalshi se presentan como mercados de predicción, pero en la práctica permiten apostar sobre casi cualquier suceso. Consumo ha ordenado su bloqueo cautelar en España.',
+'body':[
+('Qué son Polymarket y Kalshi','<p>Son plataformas de «mercados de predicción»: el usuario compra acciones sobre el resultado de un suceso futuro (unas elecciones, un partido, una decisión política) y el precio refleja la probabilidad que el mercado le da. Si aciertas, cobras; si fallas, pierdes lo apostado.</p><p>Aunque se venden como una herramienta de información, el mecanismo es el de una apuesta. Así lo planteamos desde ETC en la entrevista que nos hizo <a href="https://www.publico.es/sociedad/ataque-nuclear-israel-nueva-pandemia-apuestas-insolitas-nuevo-casino-global.html" target="_blank" rel="noopener">Diario Público</a>: al presentarse como «predicciones», el usuario cree que es menos peligroso, pero la ludopatía sigue presente.</p>'),
+('Qué ha hecho el Ministerio de Consumo','<p>Según publicó Público, el Ministerio de Consumo abrió un expediente sancionador y ordenó el bloqueo cautelar de ambas plataformas por vulnerar la normativa de juego, ya que estarían operando sin la habilitación administrativa que exige la ley en España.</p><p>En la práctica, operar juego online en España requiere licencia de la DGOJ. Si una plataforma no la tiene, no está autorizada a ofrecer sus servicios en nuestro país. Puedes ver cómo distinguirlas en nuestra guía sobre <a href="/articulos/casinos-sin-licencia-espana-como-reconocerlos/">casinos sin licencia en España</a>.</p>'),
+('Los riesgos que señalan los expertos','<ul><li><strong>Muy pocos ganan.</strong> Un estudio de la Universidad de Toronto citado por Público indica que menos del 1% de los usuarios se lleva más del 75% del dinero que circula.</li><li><strong>Problemas con los cobros.</strong> Hay usuarios que denuncian en foros que no han recibido sus ganancias.</li><li><strong>Información privilegiada.</strong> Quien conoce de antemano una decisión sensible tiene ventaja sobre el resto.</li><li><strong>Riesgo de adicción.</strong> Es el mismo patrón que en otras apuestas, con una imagen más «seria».</li></ul>'),
+('Usar VPN no te protege','<p>Hay quien accede desde otros países con una VPN para saltarse las restricciones. Eso no hace la plataforma legal en España y te deja con menos garantías si algo sale mal: sin licencia no hay un regulador al que acudir ni mecanismos de protección del jugador, como el <a href="/articulos/rgiaj-autoprohibicion-casino-online-que-hacer/">registro de autoprohibidos (RGIAJ)</a>.</p>'),
+('Si perdiste dinero, qué puedes hacer','<p>Estudiamos cada caso de forma individual. Si pagaste con tarjeta Visa o Mastercard, puede existir una vía de reclamación a través del banco (<a href="/articulos/chargeback-casino-que-es-y-como-funciona/">chargeback</a>), con <a href="/articulos/plazo-chargeback-casino-120-dias/">plazos</a> que conviene no dejar pasar. Si los depósitos se hicieron en criptomonedas, el chargeback normalmente no es aplicable y habría que valorar otras opciones.</p><p>Puedes reclamar, pero no podemos garantizar el resultado. El estudio de tu caso es gratuito y solo pagas si se recupera tu dinero.</p>'),
+('Si sientes que has perdido el control','<p>Si apostar ya te genera ansiedad o no puedes parar, pedir ayuda a tiempo marca la diferencia. En Equilibra tu Camino acompañamos a personas con problemas de juego, además de estudiar su reclamación.</p>'),
+],
+'faq':[('¿Son legales Polymarket y Kalshi en España?','Según informó Público, el Ministerio de Consumo ordenó el bloqueo cautelar de ambas y abrió un expediente sancionador por operar sin la habilitación administrativa exigida.'),
+('¿Qué son los mercados de predicción?','Plataformas donde se compran acciones sobre el resultado de sucesos futuros. En la práctica funcionan como apuestas.'),
+('¿Puedo reclamar si perdí dinero en Polymarket?','Depende de cómo pagaste. Con tarjeta Visa o Mastercard puede existir una vía de reclamación; con criptomonedas el chargeback normalmente no aplica. Estudiamos cada caso, sin garantizar el resultado.'),
+('¿Cuánto cuesta el estudio?','El estudio es gratuito y solo pagas si se recupera tu dinero.')],
+},
 ]
 
 CSS=open(os.path.join(ROOT,'_build','art.css')).read()

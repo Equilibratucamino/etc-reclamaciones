@@ -77,3 +77,7 @@ Siguientes, en este orden (uno por semana):
 - Ficha de Google Business / perfiles de ETC (LinkedIn, Instagram) enlazando a recupera.
 - app.equilibratucamino.com y equilibratucamino.com ya enlazan a recupera.
 - Revisar Search Console cada 2 semanas: consultas reales, impresiones, páginas sin indexar.
+
+## DATOS REALES Google Keyword Planner (20-dic-2026, España) — PRIORIZAR POR ESTO
+Volumen/mes: polymarket españa 1.900 (+303%); casino sin licencia 1.600; autoprohibición juego 1.600; rgiaj 1.300; casinos sin licencia española 880; casinos online sin licencia 320; kalshi españa 320 (+2.300%); ludopatía ayuda 210; qué es un chargeback 70; chargeback visa 30; chargeback mastercard 20; chargeback casino 10. Todas las variantes de "recuperar dinero casino" y "reclamar casino" salen sin volumen medible (<10): intención alta pero nicho; la demanda está en el TEMA (sin licencia, RGIAJ, Polymarket/Kalshi, ludopatía).
+Reorden de prioridad: (1) pilar "casino sin licencia en España: qué es, cómo saberlo y qué hacer si pagaste"; (2) Kalshi y Polymarket (cómo funcionan, legalidad, VPN, bloqueo, qué hacer); (3) RGIAJ/autoprohibición (profundizar: cómo apuntarse, cómo salir, qué pasa si el casino te deja jugar); (4) ludopatía ayuda + dinero perdido (puente a ETC); (5) qué es un chargeback explicado simple; (6) resto del calendario. Cada artículo debe enlazar a la landing y terminar con el CTA de recuperar.

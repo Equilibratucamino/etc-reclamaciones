@@ -129,9 +129,9 @@ src="https://www.facebook.com/tr?id=4078225929165773&ev=PageView&noscript=1"
 }
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip;max-width:100%;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before{transition:none!important;animation:none!important}}
-body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip;max-width:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--night)}
 .glow{position:absolute;border-radius:50%;filter:blur(60px);background:var(--glow);pointer-events:none;z-index:0}
 @media (max-width:768px){.glow{display:none}}
@@ -240,7 +240,13 @@ p{margin:0}
 .casino-rows{display:flex;flex-direction:column;gap:.5rem}
 .crow{display:flex;gap:.5rem;align-items:center}
 .crow .idx{flex:none;width:1.6rem;font-size:.78rem;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
-.inp{width:100%;min-width:0;font:400 .95rem var(--f-body);color:var(--ink);background:var(--soft-2);border:1.5px solid var(--line);border-radius:12px;padding:.78rem .9rem}
+.cwrap{position:relative;flex:1;min-width:0}
+.cdrop{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:30;max-height:14.5rem;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--surface);border:1.5px solid var(--green);border-radius:14px;box-shadow:0 18px 40px rgba(34,138,106,.22);padding:.3rem}
+.cdrop[hidden]{display:none}
+.cdrop button{display:block;width:100%;text-align:left;font:500 16px var(--f-body);color:var(--ink);background:transparent;border:0;border-radius:10px;padding:.7rem .8rem;cursor:pointer}
+.cdrop button:hover,.cdrop button:active{background:var(--soft)}
+.cdrop .cnone{padding:.7rem .8rem;font-size:.9rem;color:var(--muted)}
+.inp{width:100%;min-width:0;font:400 16px var(--f-body);color:var(--ink);background:var(--soft-2);border:1.5px solid var(--line);border-radius:12px;padding:.78rem .9rem}
 .inp:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px var(--mint)}
 .add{align-self:flex-start;display:inline-flex;align-items:center;gap:.45rem;font:600 .88rem var(--f-body);color:var(--green-deep);background:var(--surface);border:1.5px dashed var(--green);border-radius:999px;padding:.5rem 1rem .5rem .55rem;cursor:pointer}
 .add b{width:1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--on-green);font-size:1.1rem;line-height:1}
@@ -468,9 +474,9 @@ footer .links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem}
 
           <div class="q">
             <span class="qlabel"><span class="qn">3</span><span>¿En qué casinos? <small style="font-weight:400;color:var(--muted)">Elige de la lista o escribe el nombre</small></span></span>
-            <div class="casino-rows" id="casino-rows"><div class="crow"><span class="idx">1.</span><input class="inp" list="casino-list" name="casino" id="casino-1" placeholder="Nombre del casino" aria-label="Casino 1" autocomplete="off"></div></div>
+            <div class="casino-rows" id="casino-rows"><div class="crow"><span class="idx">1.</span><div class="cwrap"><input class="inp" name="casino" id="casino-1" placeholder="Nombre del casino" aria-label="Casino 1" autocomplete="off" autocapitalize="words" enterkeyhint="done"></div></div></div>
             <button type="button" class="add" id="add-casino"><b aria-hidden="true">+</b> Añadir otro casino</button>
-            <datalist id="casino-list"><option value="22Bet"></option><option value="5gringos"></option><option value="AmunRa"></option><option value="Bankonbet"></option><option value="Bassbet"></option><option value="Bet Ninja"></option><option value="BetAlRight"></option><option value="Betbluff"></option><option value="Beteum"></option><option value="Bethall"></option><option value="Betista"></option><option value="BetLabel"></option><option value="Betmica"></option><option value="Betovo"></option><option value="Bizzo Casino"></option><option value="Casinia"></option><option value="Casinoly"></option><option value="CoinPoker Casino"></option><option value="Crownplay"></option><option value="Daytona Spin"></option><option value="Donbet"></option><option value="Duospin"></option><option value="Freshbet"></option><option value="Frumzi"></option><option value="Godz"></option><option value="Golazzo"></option><option value="GrandClub"></option><option value="gtBet"></option><option value="Gxbet"></option><option value="Gxmble"></option><option value="Hell Spin"></option><option value="Hugo Casino"></option><option value="Ivibet"></option><option value="Kinbet"></option><option value="Kingdom Casino"></option><option value="Legiano"></option><option value="Lucki Casino"></option><option value="Mad Casino"></option><option value="Mino Casino"></option><option value="Myempire"></option><option value="MyStake"></option><option value="National Casino"></option><option value="Night Luck"></option><option value="OceanSpin"></option><option value="Ohmyspins"></option><option value="Play Baze"></option><option value="Posido"></option><option value="Reels On"></option><option value="Rich Royal"></option><option value="Ritzo"></option><option value="Rivo"></option><option value="Rocky Casino"></option><option value="Rolletto"></option><option value="Rolling slots"></option><option value="Safe Casino"></option><option value="Seven Casino"></option><option value="Slotsgem"></option><option value="Slotuna"></option><option value="Smash"></option><option value="Spin Boss"></option><option value="Spin platinum"></option><option value="Spinanga"></option><option value="Spinimax"></option><option value="Spinstar"></option><option value="Spinsy"></option><option value="Sportuna"></option><option value="Supabet"></option><option value="Talismania"></option><option value="Tenobet"></option><option value="The punter"></option><option value="Tikicasino"></option><option value="Tower Casino"></option><option value="True Luck"></option><option value="Tucán"></option><option value="Turbo Winz"></option><option value="Vegasino"></option><option value="VeloBet"></option><option value="Viperwin"></option><option value="VipLuck"></option><option value="Wazamba"></option><option value="Wild Tokyo"></option><option value="Wildrobin"></option><option value="Win airlines"></option><option value="WinRolla"></option><option value="Winstler Casino"></option><option value="Wonaco"></option></datalist>
+            
           </div>
 
           <div class="contact">
@@ -814,16 +820,41 @@ footer .links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem}
   }
   q.addEventListener('input',render);render();
 
-  // datalist + casino rows
-  var dl=document.getElementById('casino-list');
-  CASINOS.forEach(function(c){var o=document.createElement('option');o.value=c;dl.appendChild(o)});
+  // casino rows + custom dropdown (the native datalist shows nothing on iPhone)
   var rows=document.getElementById('casino-rows'), count=1;
+  var openDrop=null;
+  function closeDrop(){if(openDrop){openDrop.hidden=true;openDrop=null;}}
+  function attach(inp){
+    var wrap=inp.parentNode, drop=document.createElement('div');
+    drop.className='cdrop';drop.hidden=true;drop.setAttribute('role','listbox');wrap.appendChild(drop);
+    function show(){
+      var t=norm(inp.value.trim()),n=0;drop.innerHTML='';
+      CASINOS.forEach(function(c){
+        if(t&&norm(c).indexOf(t)<0)return;
+        var b=document.createElement('button');b.type='button';b.textContent=c;b.setAttribute('role','option');
+        b.addEventListener('pointerdown',function(e){e.preventDefault();});
+        b.addEventListener('click',function(){inp.value=c;closeDrop();inp.dispatchEvent(new Event('input',{bubbles:true}));inp.blur();});
+        drop.appendChild(b);n++;
+      });
+      if(!n){var m=document.createElement('div');m.className='cnone';m.textContent='No está en la lista: escribe el nombre tal cual y lo revisamos.';drop.appendChild(m);}
+      if(openDrop&&openDrop!==drop)openDrop.hidden=true;
+      drop.hidden=false;openDrop=drop;
+    }
+    inp.addEventListener('focus',show);
+    inp.addEventListener('click',show);
+    inp.addEventListener('input',show);
+    inp.addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Enter'){if(e.key==='Enter')e.preventDefault();closeDrop();}});
+    inp.addEventListener('blur',function(){setTimeout(function(){if(document.activeElement!==inp&&openDrop===drop)closeDrop();},120);});
+  }
+  document.addEventListener('pointerdown',function(e){if(openDrop&&!openDrop.parentNode.contains(e.target))closeDrop();});
+  attach(document.getElementById('casino-1'));
   function addRow(focus){
     count++;
     var d=document.createElement('div');d.className='crow';
-    d.innerHTML='<span class="idx">'+count+'.</span><input class="inp" list="casino-list" name="casino" id="casino-'+count+'" placeholder="Nombre del casino" aria-label="Casino '+count+'" autocomplete="off">';
+    d.innerHTML='<span class="idx">'+count+'.</span><div class="cwrap"><input class="inp" name="casino" id="casino-'+count+'" placeholder="Nombre del casino" aria-label="Casino '+count+'" autocomplete="off" autocapitalize="words" enterkeyhint="done"></div>';
     rows.appendChild(d);
-    if(focus)d.querySelector('input').focus();
+    var inp=d.querySelector('input');attach(inp);
+    if(focus)inp.focus();
   }
   document.getElementById('add-casino').addEventListener('click',function(){addRow(true)});
 
